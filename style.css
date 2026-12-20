@@ -50,7 +50,7 @@
     --selection-text: #FFFFFF;
 
     /* Typography */
-    --font-family: 'Inter', sans-serif;
+    --font-family: "Courier New", monospace;
 }
 
 * {
